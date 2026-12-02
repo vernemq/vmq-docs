@@ -141,7 +141,7 @@ Ensures that the connection pool named `config.pool_id` is setup in the system. 
 * `database`: MySQL database name.
 * `encoding`: Encoding \(default is latin1\)
 
-This call throws a badarg error in case it cannot setup the pool otherwise it returns `true`.
+This call throws a badarg error in case it cannot setup the pool; otherwise, it returns `true`.
 
 **execute**
 
@@ -357,14 +357,14 @@ This call returns a Lua table, `true`, `false`, or `nil`. In case it cannot pars
 memcached.ensure_pool(config)
 ```
 
-Ensures that the pool named `config.pool_id` is setup in the system, The `config` argument is a lua table holding the following keys:
+Ensures that the pool named `config.pool_id` is setup in the system. The `config` argument is a Lua table holding the following keys:
 
 * `pool_id`: Name of the connection pool \(mandatory\).
 * `size`: Size of the connection pool \(default is 5\).
 * `host`: Host name for the Memcached server \(default is localhost\)
 * `port`: Port that the Redis server is listening on \(default is 11211\).
 
-This call throws a badarg error in case it cannot setup the pool otherwise it returns `true`.
+This call throws a badarg error in case it cannot setup the pool; otherwise, it returns `true`.
 
 **flush\_all\(pool\_id\)**
 
@@ -435,7 +435,7 @@ Ensures that the connection pool named `config.pool_id` is setup in the system. 
 * `pool_id`: Name of the connection pool \(mandatory\).
 * `size`: Size of the connection pool \(default is 10\).
 
-This call throws a badarg error in case it cannot setup the pool otherwise it returns `true`.
+This call throws a badarg error in case it cannot setup the pool; otherwise, it returns `true`.
 
 **get, put, post, delete**
 
@@ -446,7 +446,7 @@ http.post(pool_id, url, body, headers)
 http.delete(pool_id, url, body, headers)
 ```
 
-Executes a HTTP request with the given url and args.
+Executes an HTTP request with the given URL and arguments.
 
 * `url`: A valid http url.
 * `body`: optional body to be included in the request.

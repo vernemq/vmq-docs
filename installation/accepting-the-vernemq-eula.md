@@ -4,7 +4,7 @@ To use the VerneMQ pre-built packages and Docker images you have to accept the [
 
 ## For OS Packages
 
-Accepting the EULA for OS packages can be done by either changing the `accept_eula` line in the `vernemq.conf` file from `no` to `yes` or accepting the EULA the first time starting VerneMQ. In general, the installation of VerneMQ OS packages is now a 3 step process:
+Accepting the EULA for OS packages can be done by either changing the `accept_eula` line in the `vernemq.conf` file from `no` to `yes` or accepting the EULA the first time starting VerneMQ. In general, the installation of VerneMQ OS packages is now a 3-step process:
 
 1. If you install the package with tools like `dpkg` \(example: `sudo dpkg -i vernemq-1.10.0.xenial.x86_64.deb`\), VerneMQ will install but will fail to start due to the missing EULA acceptance.
 2. Accept the EULA by running `sudo vernemq chkconfig` or by adding the following line to your `vernemq.conf file`: `accept_eula = yes`.
@@ -27,4 +27,3 @@ and similarly for the [VerneMQ Operator](../guides/vernemq-on-kubernetes.md#depl
 `env:   
     - name: DOCKER_VERNEMQ_ACCEPT_EULA   
       value: "yes"`
-

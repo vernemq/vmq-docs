@@ -6,7 +6,7 @@ description: >-
 
 # HTTP API
 
-The VerneMQ HTTP API is enabled by default and installs an HTTP handler on `http://localhost:8888/api/v1`. To read more about configuring the HTTP listener, see [HTTP Listener Configuration](../configuration/http-listeners.md). You can configure a HTTP listener, or a HTTPS listener to serve the HTTP API v1.
+The VerneMQ HTTP API is enabled by default and installs an HTTP handler on `http://localhost:8888/api/v1`. To read more about configuring the HTTP listener, see [HTTP Listener Configuration](../configuration/http-listeners.md). You can configure an HTTP listener or an HTTPS listener to serve the HTTP API v1.
 
 ## Managing API keys
 The VerneMQ HTTP API uses basic authentication where an API key is passed as the username and the password is left empty, as an alternative the x-api-key header option can be used. API keys have a scope and (optional) can have an expiry date. So the first step to us the HTTP API is to create an API key.
@@ -57,12 +57,12 @@ vmq-admin api-key delete key=JxctXkZ1OTVnlwvguSCE9KtujacMkOLF
 ```
 
 ### Advanced Settings (key rotation, key complexity)
-You can specifiy the minimal length of an API key (default: 0) in vernemq.conf
+You can specify the minimum length of an API key (default: 0) in vernemq.conf
 ```text
 min_apikey_length = 30
 ```
 
-or a set a max duration of an API key before it expires (default: undefined) 
+or set a maximum duration for an API key before it expires (default: undefined) 
 ```text
 max_apikey_expiry_days = 180
 ```
@@ -82,7 +82,7 @@ Possible modules are vmq_metrics_http,vmq_http_mgmt_api, vmq_status_http, vmq_he
 
 ## API usage
 
-The VerneMQ HTTP API is a wrapper over the [`vmq-admin`](introduction.md) CLI tool, and anything that can be done using `vmq-admin` can be done using the HTTP API. Note that the HTTP API is therefore subject to any changes made to the `vmq-admin` tools and their flags & options structure. All requests are performed doing a HTTP GET and if no errors occurred an HTTP 200 OK code is returned with a possible non-empty JSON payload.
+The VerneMQ HTTP API is a wrapper over the [`vmq-admin`](introduction.md) CLI tool, and anything that can be done using `vmq-admin` can be done using the HTTP API. Note that the HTTP API is therefore subject to any changes made to the `vmq-admin` tools and their flags & options structure. All requests are performed using an HTTP GET, and if no errors occurr, an HTTP 200 OK code is returned with a possible non-empty JSON payload.
 
 The API is using basic auth where the API key is passed as the username. An example using `curl` would look like this:
 

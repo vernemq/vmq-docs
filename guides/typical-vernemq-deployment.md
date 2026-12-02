@@ -63,7 +63,7 @@ As mentioned earlier clients in this scenario are using persistent sessions. In 
 
 #### Handling large fan-ins
 
-In many systems the MQTT clients provide a lot of data by periodically broadcasting data to the MQTT cluster. The amount of published messages can very easily become hard to manage for a single MQTT client. Further using normal MQTT subscriptions all subscribers would receive the same messages, so adding more subscribers to a topic doesn't help handling the amount of messages. To solve this VerneMQ implements a concept called [shared subscriptions](../configuration/shared_subscriptions.md) which makes it possible to distribute MQTT messages published to a topic over several MQTT clients. In this specific scenario this would mean the Backend-Services would consist of a set of clients subscribing to cluster nodes using shared subscriptions. 
+In many systems the MQTT clients provide a lot of data by periodically broadcasting data to the MQTT cluster. The amount of published messages can very easily become hard to manage for a single MQTT client. Further, using normal MQTT subscriptions, all subscribers would receive the same messages, so adding more subscribers to a topic doesn't help handle the amount of messages. To solve this, VerneMQ implements a concept called [shared subscriptions](../configuration/shared_subscriptions.md) which makes it possible to distribute MQTT messages published to a topic over several MQTT clients. In this specific scenario this would mean the Backend-Services would consist of a set of clients subscribing to cluster nodes using shared subscriptions.
 
 To avoid expensive intra-node communication, VerneMQ shared subscriptions support a policy called `local_only` which means that messages being will be delivered to shared subscribers on the local node only and not forwarded to shared subscribers on other nodes in the cluster. With this policy messages for the backend-services can be delivered in the fastest and most expedient manner with the lowest overhead. See the [shared subscriptions](../configuration/shared_subscriptions.md) documentation for more information. 
 
@@ -78,8 +78,3 @@ An important guideline in protecting a VerneMQ cluster from overload is to allow
 ### Deploying a VerneMQ cluster
 
 Somehow a system like this has to be deployed. How to do this will not be covered here, bit it is certainly possible to deploy VerneMQ using tools like[ Ansible](https://www.ansible.com/), [Chef](https://www.chef.io/products/chef-infra/) or [Puppet](https://puppet.com/) or use container solutions such as Kubernetes. For more information on how to deploy VerneMQ on Kubernetes check out our guide: [VerneMQ on Kubernetes](vernemq-on-kubernetes.md).
-
-
-
-
-

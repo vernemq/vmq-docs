@@ -74,7 +74,7 @@ Most hooks don't require conditions and are mainly used as event handlers. In th
 
 ![](../.gitbook/assets/all.png)
 
-A rather specific case is the need to call only one plugin instead of iterating through the whole chain. VerneMQ uses such hooks for it's pluggable message storage system.
+A rather specific case is the need to call only one plugin instead of iterating through the whole chain. VerneMQ uses such hooks for its pluggable message storage system.
 
 ![](../.gitbook/assets/only.png)
 
@@ -110,4 +110,3 @@ The `vmq_types.hrl` exposes all the type specs used by the hooks. The following 
 -type payload()             :: binary().
 -type flag()                :: boolean().
 ```
-

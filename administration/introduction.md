@@ -30,7 +30,7 @@ To check for the global cluster state in case the local VerneMQ node is down, yo
 {% endhint %}
 
 {% hint style="info" %}
-`vmq-admin` uses RPC to connect to some node. By default, it has a timeout of 60secs before vmq-admin terminates with a RPC timeout. Sometimes a call (for example cluster leave) might need more time. In that case, you can set a different timeout with vmq-admin -rpctimeout timeoutsecs or even -rpctimeout infinity.  
+`vmq-admin` uses RPC to connect to some node. By default, it has a timeout of 60secs before vmq-admin terminates with an RPC timeout. Sometimes a call (for example cluster leave) might need more time. In that case, you can set a different timeout with vmq-admin -rpctimeout timeoutsecs or even -rpctimeout infinity.
 {% endhint %}
 
 {% hint style="danger" %}

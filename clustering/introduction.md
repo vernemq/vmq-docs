@@ -81,7 +81,7 @@ So, case A was the happy case. You left the cluster with your node in a controll
 
 Let's look at the second possibility where the node is already down. Your cluster is still counting on it though and possibly blocking new subscription for that reason, so you want to make the node leave.
 
-To do this, use the same command\(s\) as in the first case. There is one important consequence to note: by making a stopped node leave, you basically throw away persistant queue content, as VerneMQ won't be able to migrate or deliver it.
+To do this, use the same command\(s\) as in the first case. There is one important consequence to note: by making a stopped node leave, you basically throw away persistent queue content, as VerneMQ won't be able to migrate or deliver it.
 
 Let's repeat that to make sure:
 
