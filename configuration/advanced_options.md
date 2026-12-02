@@ -24,7 +24,7 @@ Specify how queues should process messages, either the `fifo` or `lifo` way, wit
 queue_type = fifo
 ```
 
-### Max Message Rate
+## Max Message Rate
 
 Limits the node's average incoming publish rate per connection per second (all PUBLISH
 packets of the node divided by its open connections). While the average is at or above
