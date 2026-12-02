@@ -24,11 +24,18 @@ Specify how queues should process messages, either the `fifo` or `lifo` way, wit
 queue_type = fifo
 ```
 
-## Max Message Rate
+### Max Message Rate
 
-Specifies the maximum incoming publish rate per session per second. Depending on the underlying network buffers this rate isn't enforced. Defaults to `0`, which means no rate limits apply. Setting to a value of `2` limits any publisher to 2 messages per second, for instance.
+Limits the node's average incoming publish rate per connection per second (all PUBLISH
+packets of the node divided by its open connections). While the average is at or above
+the limit, publishing sessions aren't read for 1 second. It is not a limit per session.
+Throttled clients can keep sending into the OS TCP buffers until they're full, so the
+rate isn't strictly enforced. Each connection has its own receive buffer, sized by
+`listener.tcp.buffer_sizes` or, if unset, by Linux `net.ipv4.tcp_rmem`; total TCP buffer
+memory of the host is capped by `net.ipv4.tcp_mem`. Defaults to 0, which means no rate
+limits apply.
 
-```text
+```
 max_message_rate = 2
 ```
 
