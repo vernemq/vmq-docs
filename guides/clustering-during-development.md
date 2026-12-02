@@ -6,7 +6,7 @@ description: This describes a quick way to create a VerneMQ cluster on developer
 
 Sometimes you want to have a quick way to test a cluster on your development machine as a VerneMQ developer. 
 
-You need to take care of a couple things if you want to run multiple VerneMQ instances on the same machine. There is a `make` option that let's you build multiple releases, as a commodity, taking care of all the configuration. 
+You need to take care of a couple of things if you want to run multiple VerneMQ instances on the same machine. There is a `make` option that lets you build multiple releases, as a convenience, taking care of all the configuration.
 
 First, build a normal release \(this is just needed the first time\) with:
 
@@ -22,7 +22,7 @@ You can then start the respective broker instances in 3 terminal windows, by usi
 
 `➜ (_build/dev2/rel/vernemq/bin) ✗ vernemq console`
 
-The MQTT listeners will of course be configured differently for each node \(the default 1883 port is not used, so that you can still run a default MQTT broker besides your dev nodes\). A couple of other ports are also adapted \(HTTP status page, cluster communication\). The MQTT ports are automically configured in increasing steps of 50: \(if in doubt, consult the respective `vernemq.conf` files\)
+The MQTT listeners will of course be configured differently for each node \(the default 1883 port is not used, so that you can still run a default MQTT broker besides your dev nodes\). A couple of other ports are also adapted \(HTTP status page, cluster communication\). The MQTT ports are automatically configured in increasing steps of 50: \(if in doubt, consult the respective `vernemq.conf` files\)
 
 | Node | MQTT listener port |
 | :--- | :--- |

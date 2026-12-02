@@ -75,7 +75,7 @@ $ vmq-admin session show --topic --client_id --topic=~some/other/.*
 +---------+-----------------+
 ```
 
-A regex search uses the =~ syntax and is currently limited to alpha-numeric searches. Please note that the regex search consumes more load an a node than a regular search.
+A regex search uses the =~ syntax and is currently limited to alphanumeric searches. Please note that the regex search consumes more load on a node than a regular search.
 
 ```text
 $ vmq-admin session show --topic --client_id --topic=some/topic

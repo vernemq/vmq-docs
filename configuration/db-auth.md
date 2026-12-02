@@ -410,7 +410,7 @@ vmq_diversity.mongodb.port = 27017
 # vmq_diversity.mongodb.database =
 ```
 
-VerneMQ supports MongoDB's DNS SRV record lookup to fetch a seed list. Specify the hostname of hosted database as a `srv` option instead of `host` and `port`. VerneMQ will randomly choose a host/port combination from the seed list returned in the DNS SRV record. MongoDB SRV connections use TLS by default. You will need to configure TLS support for MongoDB for most SRV connections.
+VerneMQ supports MongoDB's DNS SRV record lookup to fetch a seed list. Specify the hostname of the hosted database as an `srv` option instead of `host` and `port`. VerneMQ will randomly choose a host/port combination from the seed list returned by the DNS SRV lookup. MongoDB SRV connections use TLS by default. You will need to configure TLS support for MongoDB for most SRV connections.
 
 ```text
 vmq_diversity.auth_mongodb.enabled = on

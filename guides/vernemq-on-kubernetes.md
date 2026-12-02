@@ -6,7 +6,7 @@ description: This guide describes how to deploy a VerneMQ cluster on Kubernetes
 
 ## Intro
 
-Kubernetes \(K8s\) is possibly the most mature technology for deploying Docker containers at scale. While running a single Docker container is supposed to be easy, running a Kubernetes cluster definitely isn't. That's why we recommended to work with a certified Kubernetes partner such as [Amazon AWS EKS](https://aws.amazon.com/eks/), [Google Cloud GKE](https://cloud.google.com/kubernetes-engine/), [Microsoft Azure AKS](https://azure.microsoft.com/en-us/services/kubernetes-service/), or [DigitalOcean](https://www.digitalocean.com/products/kubernetes/).
+Kubernetes \(K8s\) is possibly the most mature technology for deploying Docker containers at scale. While running a single Docker container is supposed to be easy, running a Kubernetes cluster definitely isn't. That's why we recommend working with a certified Kubernetes partner such as [Amazon AWS EKS](https://aws.amazon.com/eks/), [Google Cloud GKE](https://cloud.google.com/kubernetes-engine/), [Microsoft Azure AKS](https://azure.microsoft.com/en-us/services/kubernetes-service/), or [DigitalOcean](https://www.digitalocean.com/products/kubernetes/).
 
 If your applications already live in Docker containers and are deployed on Kubernetes it can be beneficial to also run VerneMQ on Kubernetes. This guide covers how to successfully deploy a VerneMQ cluster on Kubernetes. Multiple options exist to deploy a VerneMQ cluster at this point. This guide describes how to use the official Helm chart as well as the still experimental Kubernetes Operator.
 
@@ -117,10 +117,4 @@ Multiple third-party ingress controllers exist, however most of them focus on ha
 2. Terminate TLS outside VerneMQ.
 3. Configure the Pod NodeAffinity correctly to ensure that only one VerneMQ pod is scheduled on any Kubernetes cluster node.
 4. It's preferred to have a smaller number of Pods that are very powerful in terms of available CPU and RAM than the opposite.
-
-
-
-
-
-
 

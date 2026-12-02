@@ -19,7 +19,7 @@ $ vmq-admin retain show
 ```
 
 {% hint style="success" %}
-Note, by default a maximum of 100 results are returned. This is a mechanism to protect the from overload as there can be millions of retained messages. Use `--limit=<RowLimit>` to override the default value.
+Note, by default a maximum of 100 results are returned. This is a mechanism to protect the broker from overload as there can be millions of retained messages. Use `--limit=<RowLimit>` to override the default value.
 {% endhint %}
 
 Besides listing the retained messages it is also possible to filter them:

@@ -1,12 +1,12 @@
 ---
-description: How to implement VerneMQ plugins using a HTTP/HTTPS interface
+description: How to implement VerneMQ plugins using an HTTP/HTTPS interface
 ---
 
 # Webhooks
 
 The VerneMQ Webhooks plugin provides an easy and flexible way to build powerful plugins for VerneMQ using web hooks. With VerneMQ Webhooks you are free to select the implementation language to match your technical requirements or the language in which you feel comfortable and productive in. You can use any modern language such as Python, Go, C\#/.Net and indeed any language in which you can build something that can handle HTTP(s) requests.
 
-The idea of VerneMQ Webhooks very simple: you can register an HTTP(s) endpoint with a VerneMQ plugin hook and whenever the hook \(such as `auth_on_register`\) is called, the VerneMQ Webhooks plugin dispatches a HTTP post request to the registered endpoint. The HTTP post request contains a HTTP header like `vernemq-hook: auth_on_register` and a JSON encoded payload. The endpoint then responds with code 200 on success and with a JSON encoded payload informing the VerneMQ Webhooks plugin which action to take \(if any\).
+The idea of VerneMQ Webhooks is very simple: you can register an HTTP(s) endpoint with a VerneMQ plugin hook and whenever the hook \(such as `auth_on_register`\) is called, the VerneMQ Webhooks plugin dispatches an HTTP POST request to the registered endpoint. The HTTP POST request contains an HTTP header like `vernemq-hook: auth_on_register` and a JSON-encoded payload. The endpoint then responds with code 200 on success and with a JSON-encoded payload informing the VerneMQ Webhooks plugin which action to take \(if any\).
 
 ## Configuring webhooks
 
@@ -131,7 +131,7 @@ Other possible responses are "next", meaning that the next callback should be tr
 }
 ```
 
-Errors, e.g. authentication failures, are returned by a an "error" payload, either with the predefined "not_allowed"
+Errors, e.g. authentication failures, are returned by an "error" payload, either with the predefined "not_allowed"
 
 ```javascript
 {
@@ -377,7 +377,7 @@ Example response:
 }
 ```
 
-An other possible response is "next".
+Another possible response is "next".
 
 ### on\_offline\_message
 

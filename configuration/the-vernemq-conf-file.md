@@ -32,7 +32,7 @@ allow_anonymous = off
 ##   - on or off
 allow_register_during_netsplit = off
 
-## Allow message publishs even when a VerneMQ cluster is inconsistent.
+## Allow message publishes even when a VerneMQ cluster is inconsistent.
 ## 
 ## Default: off
 ## 
@@ -56,7 +56,7 @@ allow_subscribe_during_netsplit = off
 ##   - on or off
 allow_unsubscribe_during_netsplit = off
 
-## Client registrations can be either happen in a coordinated or
+## Client registrations can be happen in either a coordinated or
 ## uncoordinated fashion. Uncoordinated registrations are faster and
 ## will cause other clients with the same client-id to be eventually
 ## disconnected, while coordinated ensures that any other client with
@@ -68,7 +68,7 @@ allow_unsubscribe_during_netsplit = off
 ##   - on or off
 coordinate_registrations = on
 
-## Secret to be used for crendentials obfuscation. Default is "random" which
+## Secret to be used for credentials obfuscation. Default is "random" which
 ## generates a random string.
 ## 
 ## Default: random
@@ -78,7 +78,7 @@ coordinate_registrations = on
 logging.obfuscation_secret = random
 
 ## Client disconnect due to keepalive is by default a warning. In unstable networks
-## it might be "expected" behaviour to have a lot of those warnings. This allows to
+## it might be "expected" behaviour to have a lot of those warnings. This allows you to
 ## downgrade the warning to an info message.
 ## 
 ## Default: on
@@ -148,7 +148,7 @@ max_inflight_messages = 20
 ## The maximum number of messages to hold in the queue above
 ## those messages that are currently in flight. Defaults to 1000. This affects
 ## messages of any QoS. Set to -1 for no maximum (not recommended).
-## This option allows to control how a specific client session can deal
+## This option allows you to control how a specific client session can deal
 ## with message bursts. As a general rule of thumb set
 ## this number a bit higher than the expected message rate a single consumer is
 ## required to process. Note that setting this value to 0 will totally block
@@ -201,7 +201,7 @@ max_message_size = 0
 ##   - on or off
 upgrade_outgoing_qos = off
 
-## listener.tcp.buffer_sizes is an list of three integers
+## listener.tcp.buffer_sizes is a list of three integers
 ## (sndbuf,recbuf,buffer) specifying respectively the kernel TCP send
 ## buffer, the kernel TCP receive buffer and the user-level buffer
 ## size in the erlang driver.
@@ -635,9 +635,9 @@ listener.http.default = 127.0.0.1:8888
 ## listener.ssl.psk_identity_hint = VMQ_PSK
 
 ## If PSK support is enabled, the pre-shared keys must be provided as key value pairs
-## seperated by a seperator (by default ":"), e.g.
+## separated by a separator (by default ":"), e.g.
 ## mypskidentity:mypskkey
-## The key is a string (not hex-encoded). The psk file is used for all listerners.
+## The key is a string (not hex-encoded). The psk file is used for all listeners.
 ## 
 ## Default: ./etc/vmq.psk
 ## 
@@ -2025,4 +2025,3 @@ leveldb.compression = on
 ##   - one of: snappy, lz4
 leveldb.compression.algorithm = lz4
 ```
-

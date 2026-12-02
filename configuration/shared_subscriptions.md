@@ -22,7 +22,7 @@ Currently four message distribution policies for shared subscriptions are suppor
 shared_subscription_policy = prefer_local
 ```
 
-When a messages is being delivered to subscribers of a shared subscription, the message will be delivered to an online subscriber if possible, otherwise the message will be delivered to an offline subscriber.
+When a message is being delivered to subscribers of a shared subscription, the message will be delivered to an online subscriber if possible; otherwise, the message will be delivered to an offline subscriber.
 
 ![Random Message Routing for Shared Subscribers](../.gitbook/assets/random.svg)
 
@@ -51,4 +51,3 @@ mosquitto_sub -h mqtt.example.io -p 1883 -q 2 -t \$share/group/topicname/#
 mosquito_pub -h mqtt.example.io -p 1883 -t topicname -m "This is a test message"
 mosquito_pub -h mqtt.example.io -p 1883 -t topicname/group1 -m "This is a test message"
 ```
-

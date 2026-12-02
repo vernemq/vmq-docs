@@ -1,6 +1,6 @@
 # Erlang Boilerplate
 
-We recommend to use the `rebar3` toolchain to generate the basic Erlang OTP application boilerplate and start from there.
+We recommend using the `rebar3` toolchain to generate the basic Erlang OTP application boilerplate and start from there.
 
 ```text
 rebar3 new app name="myplugin" desc="this is my first VerneMQ plugin"
@@ -37,4 +37,3 @@ rebar3 compile
 Now you're ready to implement the hooks. Don't forget to add the proper `vmq_plugin_hooks` entries to your `src/myplugin.app.src` file.
 
 For a complete example, see the [vernemq\_demo\_plugin](https://github.com/vernemq/vernemq_demo_plugin).
-

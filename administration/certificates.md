@@ -3,10 +3,10 @@ description: Certificate management
 ---
 
 # Certificates
-VerneMQ supports different Transport Layer Security (TLS) options, which allow for secure communication between MQTT clients and VerneMQ. Certificates typically have only a limited validity (for example one year) after which they have to be replaced. VerneMQ allows to replace a certificate without interrupting active connections.
+VerneMQ supports different Transport Layer Security (TLS) options, which allow for secure communication between MQTT clients and VerneMQ. Certificates typically have only a limited validity (for example one year) after which they have to be replaced. VerneMQ allows you to replace a certificate without interrupting active connections.
 
 ## Replace a certificate
-Replacing a certificate straightforward. One just need to replace (overwrite) the corresponding PEM files. VerneMQ will pickup the new certificates.
+Replacing a certificate is straightforward. One just needs to replace (overwrite) the corresponding PEM files. VerneMQ will pick up the new certificates.
 
 For example, if you have the following configuration 
 
@@ -18,13 +18,13 @@ listener.ssl.keyfile = /etc/ssl/key.pem
 listener.ssl.default = 127.0.0.1:8883
 ```
 
-the files cacerts.pem, cert.pem and key.pem can be overwritten (on the filesystem!) with new certificates. VerneMQ will pick-up the certificate after some time (by default around 2min). It is possible to invalidate the certificate immedialtly by issuing the following command
+the files cacerts.pem, cert.pem and key.pem can be overwritten (on the filesystem!) with new certificates. VerneMQ will pick up the certificate after some time (by default around 2min). It is possible to invalidate the certificate immediately by issuing the following command
 
 ```text
 vmq-admin tls clear-pem-cache
 ```
 
-One can use the openssl s_client tool to verify that that the new certificate has been deployed:
+One can use the openssl s_client tool to verify that the new certificate has been deployed:
 ```text
 openssl s_client -host 127.0.0.1 -port 8883
 ```
