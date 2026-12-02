@@ -50,7 +50,7 @@ max_msgs_per_drain_step = 1000
 
 ## Default Reg View
 
-Allows to select a new default reg\_view. A reg\_view is a pre-defined way to route messages. Multiple views can be loaded and used, but one has to be selected as a default. The default routing is `vmq_reg_trie`, i.e. routing via the built-in trie data structure.
+Allows you to select a new default reg\_view. A reg\_view is a pre-defined way to route messages. Multiple views can be loaded and used, but one has to be selected as a default. The default routing is `vmq_reg_trie`, i.e. routing via the built-in trie data structure.
 
 ```text
 vmq_reg_view = "vmq_reg_trie"
@@ -81,4 +81,3 @@ listener.max_connection_lifetime = 25000
 ```
 
 It is possible to override the value in auth_on_register(_m5) to a lower limit.
-

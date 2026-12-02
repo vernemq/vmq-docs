@@ -74,7 +74,7 @@ vmq-passwd -U passwordfile
 
 `-U`
 
-> This option can be used to upgrade/convert a password file with plain text passwords into one using hashed passwords. It will modify the specified file. It does not detect whether passwords are already hashed, so using it on a password file that already contains hashed passwords will generate new hashes based on the old hashes and render the password file unusable. Note, with this option neither usernames or passwords may contain `":"`.
+> This option can be used to upgrade/convert a password file with plain text passwords into one using hashed passwords. It will modify the specified file. It does not detect whether passwords are already hashed, so using it on a password file that already contains hashed passwords will generate new hashes based on the old hashes and render the password file unusable. Note, with this option neither usernames nor passwords may contain `":"`.
 
 `passwordfile`
 
@@ -156,7 +156,7 @@ Topic access is added with lines of the format:
 topic [read|write] <topic>
 ```
 
-The access type is controlled using `read` or `write`. If not provided then read an write access is granted for the `topic`. The `topic` can use the MQTT subscription wildcards `+` or `#`.
+The access type is controlled using `read` or `write`. If not provided, then read and write access is granted for the `topic`. The `topic` can use the MQTT subscription wildcards `+` or `#`.
 
 The first set of topics are applied to all anonymous clients \(assuming `allow_anonymous = on`\). User specific ACLs are added after a user line as follows \(this is the username not the client id\):
 

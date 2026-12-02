@@ -4,7 +4,7 @@ description: VerneMQ supports multiple ways to configure one or many MQTT listen
 
 # MQTT Listeners
 
-Listeners specify on which IP address and port VerneMQ should accept new incoming connections. Depending on the chosen transport \(TCP, SSL, WebSocket\) different configuration parameters have to be provided. VerneMQ allows to write the listener configurations in a hierarchical manner, enabling very flexible setups. VerneMQ applies reasonable defaults on the top level, which can be of course overridden if needed.
+Listeners specify on which IP address and port VerneMQ should accept new incoming connections. Depending on the chosen transport \(TCP, SSL, WebSocket\) different configuration parameters have to be provided. VerneMQ allows you to write the listener configurations in a hierarchical manner, enabling very flexible setups. VerneMQ applies reasonable defaults on the top level, which can be of course overridden if needed.
 
 ```text
 # defines the default nr of allowed concurrent 
@@ -152,4 +152,3 @@ With SSL, you still need to configure authentication and authorization! That is,
 
 The default listener `listener.vmq.clustering` is used for distributing MQTT messages among the cluster nodes.
 {% endhint %}
-
