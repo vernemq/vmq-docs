@@ -35,7 +35,7 @@ rate isn't strictly enforced. Each connection has its own receive buffer, sized 
 memory of the host is capped by `net.ipv4.tcp_mem`. Defaults to 0, which means no rate
 limits apply.
 
-```
+```text
 max_message_rate = 2
 ```
 
